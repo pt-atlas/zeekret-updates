@@ -157,13 +157,17 @@ They're stored on your phone only, in encrypted storage.
 
 ## Proximity unlock / walk-away lock
 
-Fixed signal levels, chosen in **Settings › Key setup** (tuned on a Zeekr 7X):
+From .68 the levels come from **your own calibration walk** in **Settings › Key setup** (the phone's reading
+at the door and at 6 m), so they fit your phone, your car and how you carry the phone:
 
 | Preset | Approach unlock | Walk-away lock |
 |---|---|---|
-| Closest | −68 dBm · ~2.3 m | below −80 dBm for 3 s · ~7 m |
-| **Close** (recommended) | **−73 dBm · ~3.6 m** | below −84 dBm for 3 s · ~10 m |
-| Far | −78 dBm · ~5.8 m | below −88 dBm for 3 s · ~14 m |
+| Closest | right at the door | a little before 6 m (below it for 3 s) |
+| **Close** (recommended) | **halfway between the door and 6 m** | at about 6 m (below it for 3 s) |
+| Far | a few metres out | well past 6 m (below it for 3 s) |
+
+The lock level always stays at least 6 dB below the unlock level. Do the walk carrying the phone the way you
+usually do (pocket / bag). Without a calibration the old fixed levels are used (Close = −73 / −84 dBm).
 
 - Unlocks **once per arrival** (2 readings in a row at the unlock level); never repeat-unlocks.
 - Walk-away lock only after you've been at the car, then a **20 s grace**, then below the lock level for 3 s —
