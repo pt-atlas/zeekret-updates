@@ -34,11 +34,10 @@ is out.
 |---|---|---|
 | **Zeekret** (this one) | Phone + Wear OS watch | Bluetooth digital key, remote control, stats, widget, automations |
 | **[Zeekret Dash](https://github.com/pt-atlas/zeekret-dash)** | Car head unit | Blindspot camera on the HUD, digital mirror, dash cam, car controls, automations, **battery at arrival** |
-| **[Zeekret Maps Link](https://github.com/pt-atlas/zeekret-maps-link)** | Phone | Sends your live Google Maps route to Zeekret Dash, so the car shows the battery % you'll arrive with; a charger tapped in the car opens in Google Maps (1.2). Works without the Zeekret app; needs Zeekret Dash (pair code) |
 
-All three are free to try, closed-source, and published here as documentation and downloads only.
+Both are free to try, closed-source, and published here as documentation and downloads only.
 
-**🌐 All three apps on one page:** **[zeekret.pages.dev](https://zeekret.pages.dev/)**, in two parts: **📱 Phone apps** (Zeekret, Zeekret Maps Link; downloads from the latest GitHub release) and **🚗 Zeekr 7X side app** (Zeekret Dash, opened on the car's screen).
+**🌐 Both apps on one page:** **[zeekret.pages.dev](https://zeekret.pages.dev/)**, in two parts: **📱 Phone app** (Zeekret; downloads from the latest GitHub release) and **🚗 Zeekr 7X side app** (Zeekret Dash, opened on the car's screen).
 
 This repository holds **no source code** — only the releases and `latest.json`, the small file the app reads
 to know whether a newer version exists.
@@ -103,14 +102,12 @@ changed. **Search car signals** lists signals by name. Both only read from the c
 **Battery at arrival.** The car shows the battery % you'll arrive with: one small line on the head unit, **🔋 69% 🏁**
 (or **🔋 62% 🏠** for home), and on the HUD the arrival time on top with the % and km below, **🏁 08:25** / **🔋 69% · 12 km**.
 🪫 orange from 1 to 20 %, 🪫 0 % in red if you won't make it. The destination comes from:
-- **[Zeekret Maps Link](https://github.com/pt-atlas/zeekret-maps-link)** on your phone: the **live Google Maps
-  route** (also through Android Auto). Change the destination in Google Maps and the car follows.
 - **Zeekret (this app, .60 and newer):** in Google Maps tap a place ▸ **Share ▸ Zeekret ▸ Battery at arrival**. It
   also sends the car's average consumption from the Zeekr cloud, which makes the % more accurate.
 - **Home** or a **saved place**, picked on the car.
 
 Settings are under **Map link** in Zeekret Dash's side menu. Type the car's pair code (shown there) into Zeekret
-(Settings) and / or Zeekret Maps Link. Everything sent is end-to-end encrypted; the server in between can't read it.
+(Settings). Everything sent is end-to-end encrypted; the server in between can't read it.
 
 **Linking (Zeekret .64 and newer):** in Settings ▸ Zeekret Dash tap **Scan car code** and point the phone at the QR in
 Zeekret Dash ▸ Map link (or type its code). **Unlink** forgets the car.
